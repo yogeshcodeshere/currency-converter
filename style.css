@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* 👈 change this */
+    padding-top: 80px;       /* 👈 add this */
+    background-color: black;
+    color: white;
+}
+
+.container{
+    background-color: #58B09C;
+    padding: 2rem;
+    border-radius: 1rem;
+    min-height: 45vh;
+    width: 40vh;
+}
+
+
+form{
+    margin: 2rem 0 1rem 0;
+}
+
+form select, button, input{
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 0.75rem;
+}
+
+form input{
+    border: 1px solid rgba(128, 128, 128, 0.795);
+    font-size: 1rem;
+    padding-left: 0.5rem;
+    height: 3rem;
+}
+
+
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.dropdown i{
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+
+.select-container img{
+    max-width: 2rem;
+}
+
+.select-container{
+    padding: 0px 5px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: aliceblue;
+    width: 100%;
+    border-radius: 0.5rem;
+    border: 1px solid white;
+}
+
+.select-container select{
+    font-size: 0.9rem;
+    width: auto ;
+    padding: 2px;
+    background-color: aliceblue;
+}
+
+
+
+.msg{
+    margin: 2rem 0 2rem 0;
+}
+
+form button{
+    height: 3rem;
+    color: white;
+    background-color: #E05263;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
